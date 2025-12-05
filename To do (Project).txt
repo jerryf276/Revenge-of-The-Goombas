@@ -1,0 +1,23 @@
+To do (Project):
+- Make animations for character sprites
+- Think of more enemies to add into the game
+
+
+
+
+- Enemy sprites
+- Put them into game
+- Make them try to chase the player
+
+
+
+- Trees
+- Player stops moving when they bump into them
+
+
+
+Important links:
+
+ - https://rpg.fandom.com/wiki/Damage_Formula (Equation for taking damage)
+
+- https://github.com/gszauer/GamePhysicsCookbook Chapters 4-6

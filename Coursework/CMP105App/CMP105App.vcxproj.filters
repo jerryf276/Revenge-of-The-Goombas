@@ -1,0 +1,326 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Framework">
+      <UniqueIdentifier>{f2badd73-2c61-4d1a-996c-51af9b66bfe4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Battle">
+      <UniqueIdentifier>{28d74ce9-0908-45de-9960-9f886e0246e0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Overworld">
+      <UniqueIdentifier>{ed244b3c-c97b-4781-abab-fa6b3b30f0d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Title Screen">
+      <UniqueIdentifier>{531c1911-d884-4928-99b0-4d625af73476}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Options">
+      <UniqueIdentifier>{d3bf76fa-023b-4fc1-a393-a795fd8a1606}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Levels">
+      <UniqueIdentifier>{c1524f7c-9f85-421d-8a70-3f55cb37c326}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Framework\Animation.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Framework\Collision.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Framework\GameState.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Framework\Input.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Framework\TileMap.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Framework\AudioManager.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Framework\MusicObject.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Framework\SoundObject.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Framework\GameObject.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Framework\BaseLevel.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Framework\VectorHelper.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Mario.cpp">
+      <Filter>Resource Files\Overworld</Filter>
+    </ClCompile>
+    <ClCompile Include="Bullet.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="EnemyTarget.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="Goomba.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="GoombaManager.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="Items.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="Mario_Battle.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="Mega_Man_X.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="Monster.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="Fighter.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="Pointer.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="Sonic.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="Wario.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="TreeMap.cpp">
+      <Filter>Resource Files\Overworld</Filter>
+    </ClCompile>
+    <ClCompile Include="Fireball.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="Goomboss.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="HadoukenWave.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="Background.cpp">
+      <Filter>Resource Files\Overworld</Filter>
+    </ClCompile>
+    <ClCompile Include="GoombossOverworld.cpp">
+      <Filter>Resource Files\Overworld</Filter>
+    </ClCompile>
+    <ClCompile Include="WaterTileset.cpp">
+      <Filter>Resource Files\Overworld</Filter>
+    </ClCompile>
+    <ClCompile Include="TitleScreenPointer.cpp">
+      <Filter>Resource Files\Title Screen</Filter>
+    </ClCompile>
+    <ClCompile Include="Projectile.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="OptionsPointer.cpp">
+      <Filter>Resource Files\Options</Filter>
+    </ClCompile>
+    <ClCompile Include="EndPointer.cpp">
+      <Filter>Resource Files\Options</Filter>
+    </ClCompile>
+    <ClCompile Include="PausePointer.cpp">
+      <Filter>Resource Files\Options</Filter>
+    </ClCompile>
+    <ClCompile Include="SpecialAtk.cpp">
+      <Filter>Resource Files\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="Battle.cpp">
+      <Filter>Resource Files\Levels</Filter>
+    </ClCompile>
+    <ClCompile Include="GameFinished.cpp">
+      <Filter>Resource Files\Levels</Filter>
+    </ClCompile>
+    <ClCompile Include="GameOver.cpp">
+      <Filter>Resource Files\Levels</Filter>
+    </ClCompile>
+    <ClCompile Include="HowToPlay.cpp">
+      <Filter>Resource Files\Levels</Filter>
+    </ClCompile>
+    <ClCompile Include="Level.cpp">
+      <Filter>Resource Files\Levels</Filter>
+    </ClCompile>
+    <ClCompile Include="OptionsMenu.cpp">
+      <Filter>Resource Files\Levels</Filter>
+    </ClCompile>
+    <ClCompile Include="PauseMenu.cpp">
+      <Filter>Resource Files\Levels</Filter>
+    </ClCompile>
+    <ClCompile Include="TitleScreen.cpp">
+      <Filter>Resource Files\Levels</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="README.txt">
+      <Filter>Framework</Filter>
+    </Text>
+    <Text Include="DO_NOT_EDIT.txt">
+      <Filter>Framework</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Framework\Animation.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Framework\Collision.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Framework\GameState.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Framework\Input.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Framework\TileMap.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Framework\AudioManager.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Framework\MusicObject.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Framework\SoundObject.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Framework\GameObject.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Framework\BaseLevel.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Framework\VectorHelper.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Mario.h">
+      <Filter>Resource Files\Overworld</Filter>
+    </ClInclude>
+    <ClInclude Include="Wario.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="Sonic.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="Mega_Man_X.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="Mario_Battle.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="Bullet.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="EnemyTarget.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="Fighter.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="Goomba.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="GoombaManager.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="Monster.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="Items.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="TreeMap.h">
+      <Filter>Resource Files\Overworld</Filter>
+    </ClInclude>
+    <ClInclude Include="Pointer.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="Goomboss.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="Fireball.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="HadoukenWave.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="SpecialAtk.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="Background.h">
+      <Filter>Resource Files\Overworld</Filter>
+    </ClInclude>
+    <ClInclude Include="GoombossOverworld.h">
+      <Filter>Resource Files\Overworld</Filter>
+    </ClInclude>
+    <ClInclude Include="WaterTileset.h">
+      <Filter>Resource Files\Overworld</Filter>
+    </ClInclude>
+    <ClInclude Include="TitleScreenPointer.h">
+      <Filter>Resource Files\Title Screen</Filter>
+    </ClInclude>
+    <ClInclude Include="Projectile.h">
+      <Filter>Resource Files\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="OptionsPointer.h">
+      <Filter>Resource Files\Options</Filter>
+    </ClInclude>
+    <ClInclude Include="EndPointer.h">
+      <Filter>Resource Files\Options</Filter>
+    </ClInclude>
+    <ClInclude Include="PausePointer.h">
+      <Filter>Resource Files\Options</Filter>
+    </ClInclude>
+    <ClInclude Include="Battle.h">
+      <Filter>Resource Files\Levels</Filter>
+    </ClInclude>
+    <ClInclude Include="GameFinished.h">
+      <Filter>Resource Files\Levels</Filter>
+    </ClInclude>
+    <ClInclude Include="GameOver.h">
+      <Filter>Resource Files\Levels</Filter>
+    </ClInclude>
+    <ClInclude Include="HowToPlay.h">
+      <Filter>Resource Files\Levels</Filter>
+    </ClInclude>
+    <ClInclude Include="Level.h">
+      <Filter>Resource Files\Levels</Filter>
+    </ClInclude>
+    <ClInclude Include="OptionsMenu.h">
+      <Filter>Resource Files\Levels</Filter>
+    </ClInclude>
+    <ClInclude Include="PauseMenu.h">
+      <Filter>Resource Files\Levels</Filter>
+    </ClInclude>
+    <ClInclude Include="TitleScreen.h">
+      <Filter>Resource Files\Levels</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

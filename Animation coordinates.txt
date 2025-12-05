@@ -1,0 +1,65 @@
+Sonic spin:
+
+33 x 33 size
+
+
+1 - 308 x 287
+
+
+2 - 343 x 287
+
+
+3  - 380 x 287
+
+
+4 - 414 x 287
+
+
+5 - 451 x 288
+
+
+6 - 489 x 288
+
+
+
+
+
+
+Wario charge:
+
+36 x 33 Size
+
+
+
+1 - 5 x 678
+
+2 - 42 x 678
+
+3 - 78 x 678
+
+4 - 115 x 678
+
+5 - 150 x 678
+
+
+
+X shooting:
+
+45 x 50 size
+
+1 - 13 x 679
+2 - 62 x 679
+
+
+
+Mario Jumping:
+
+
+
+26 x 40
+
+
+1 - 61 x 372 - When taking off
+2 - 87 x 372 - At halfway point
+3 - 115 x 372 - Nearing impact
+4 - 142 x 372 - Hitting enemy
